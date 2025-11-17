@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "867817880843",
+    "project_id": "water-level-monitoring-86c0e",
+    "storage_bucket": "water-level-monitoring-86c0e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867817880843:android:f2780ab81216d0fe87360e",
+        "android_client_info": {
+          "package_name": "eu.tutorials.waterlevelapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAL8T8W77ddAu0WucsPIbdBznOkh75bd2E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
